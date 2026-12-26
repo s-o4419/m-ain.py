@@ -24,3 +24,27 @@
 # Purpose
 # Example
 # List
+# Store student records
+# students = []
+# Tuple
+# Store fixed information
+# student = ("John", 20)
+# Set
+# Store unique student IDs
+# student_ids = set()
+# 4. Build the project
+
+# from students import add_student, display_students
+# from students import remove_student
+# from courses import register_course, display_courses
+
+students = []
+student_ids = set()
+courses = set()
+
+# from students import add_student, display_students
+# from students import remove_student
+# from courses import register_course, display_courses
+
+students = []
+student_ids = set()
