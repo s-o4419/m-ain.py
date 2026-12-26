@@ -76,4 +76,10 @@ def menu():
 
         elif choice == "6":
             print("Goodbye!")
-            
+            else:
+            print("Invalid option. Try again.")
+
+if _name_ == "_main_":
+    menu()
+# Create students.py:
+
