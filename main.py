@@ -48,3 +48,13 @@ courses = set()
 
 students = []
 student_ids = set()
+courses = set()
+
+def menu():
+    while True:
+        print("\n===== STUDENT MANAGEMENT SYSTEM =====")
+        print("1. Add student")
+        print("2. Display students")
+        print("3. Remove student")
+        print("4. Register course")
+        print("5. Display courses") 
