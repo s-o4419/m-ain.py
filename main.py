@@ -10,3 +10,17 @@
 # Search for students. 
 # Compare course registrations. 
 # Display reports.
+# 2. Project structure
+# python-data-structures/
+# |
+# |-- main.py
+# |-- students.py
+# |-- courses.py
+# |-- reports.py
+# |-- README.md
+# L___ requirements.txt
+# 3. Data structures used
+# Structure
+# Purpose
+# Example
+# List
