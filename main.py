@@ -82,4 +82,11 @@ def menu():
 if _name_ == "_main_":
     menu()
 # Create students.py:
+def add_student(students, student_ids):
+    student_id = input("Student ID: ")
+    if student_id in student_ids:
+        print("Student ID already exists!")
+        return
+    name = input("Student name: ")
+    age = int(input("Student age: "))
 
