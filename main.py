@@ -89,4 +89,8 @@ def add_student(students, student_ids):
         return
     name = input("Student name: ")
     age = int(input("Student age: "))
+# Tuple: fixed student information
+    student = (student_id, name, age)
 
+    # List: stores student records
+    student.append(student)
