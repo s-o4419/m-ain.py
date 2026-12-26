@@ -57,4 +57,23 @@ def menu():
         print("2. Display students")
         print("3. Remove student")
         print("4. Register course")
-        print("5. Display courses") 
+        print("4. Register course")
+        print("5. Display courses")
+        print("6. Exit")
+
+        choice = input("Choose an option: ")
+        if choice == "1":
+             add_student(students, student_ids)
+        elif choice == "2":
+             display_students(students)
+        elif choice == "3":
+            remove_student(students, student_ids)
+        elif choice == "4":
+            register_course(courses)
+
+        elif choice == "5":
+            display_course(courses)
+
+        elif choice == "6":
+            print("Goodbye!")
+            
